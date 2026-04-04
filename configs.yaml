@@ -1,0 +1,12 @@
+model:
+  padding : 1
+  out_1 : 12
+  out_2 : 24
+  out_3 : 48
+  out_4 : 96
+  kernel_pool : 2
+  kernel_conv : 3
+  stride : 2
+
+training:
+  end_epoch : 12
